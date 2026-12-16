@@ -1,3 +1,7 @@
+# Thanks https://github.com/Jakeschincariol/replica-skill for the skill 
+
+I have just made the skills for multiagent, i am not the parent for the skill
+
 # Installing the Replica skill pack in your AI tool
 
 Replica is eleven skills that clone any app: reverse-engineer it, rebuild it, test it, then fix what its users hate. Free, MIT, no signup, no API key.
