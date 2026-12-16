@@ -257,4 +257,4 @@ Delete the folders listed in the table under [Quick start](#quick-start) for the
 
 They rebuild what an app does, never what it owns: no source code, logos, copy or private APIs, public pages and your own account only. They always rebrand before launch. Check trademarks and the terms of anything you used before selling; this is not legal advice.
 
-MIT licensed. Original pack by Jake Schincariol (github.com/Jakeschincariol/replica-skill).
+MIT licensed. 
