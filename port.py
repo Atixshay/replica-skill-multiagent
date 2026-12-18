@@ -1,25 +1,4 @@
 #!/usr/bin/env python3
-"""Port the Replica skill pack to other AI coding agents.
-
-Usage:
-    python3 port.py list
-    python3 port.py install <target> [--dest DIR] [--global]
-    python3 port.py install all --dest ~/my-project
-
-Targets:
-    antigravity   .agent/skills/<name>/ (+ .agent/workflows/<name>.md for slash commands)
-    codex         .codex/skills/<name>/ (Codex skills, same SKILL.md format)
-    gemini        .gemini/commands/<name>.toml + GEMINI.md index (Gemini CLI)
-    cursor        .cursor/rules/<name>.mdc
-    copilot       .github/prompts/<name>.prompt.md + .github/copilot-instructions.md
-    windsurf      .windsurf/rules/<name>.md + .windsurf/workflows/<name>.md
-    cline         .clinerules/<name>.md
-    agents        AGENTS.md (universal: Codex, Aider, Zed, Jules, and others)
-
-Skill folders (scripts, templates) are copied next to the instructions, so
-relative paths like `python3 replica-diff/parity.py` keep working.
-Standard library only. MIT, derived from Jakeschincariol/replica-skill.
-"""
 import argparse, re, shutil, sys
 from pathlib import Path
 
